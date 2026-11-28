@@ -1,0 +1,25 @@
+# Ignore all files in the data directory
+data/
+
+# Editor files
+.vscode/
+.DS_Store
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Training artifacts and notebook scratch files
+runs/
+.ipynb_checkpoints/
+
+
+
+

@@ -1,0 +1,14 @@
+# Separate env for model_training_tf.ipynb and cam_tf.ipynb (TensorFlow + Apple Metal GPU).
+# Not shared with the uv project: tensorflow-metal 1.2.0 is run with TensorFlow 2.18.1,
+# which requires numpy<2.1. The project environment pins numpy>=2.5.5 in pyproject.toml,
+# so TensorFlow gets its own environment.
+#   uv venv .venv-tf --python 3.12
+#   uv pip install --python .venv-tf/bin/python -r requirements-tf.txt
+tensorflow==2.18.1
+tensorflow-metal==1.2.0
+keras==3.15.1
+numpy==2.0.2
+opencv-python==5.1.0.95
+pandas==3.1.2
+matplotlib==3.11.2
+ipykernel==7.4.0

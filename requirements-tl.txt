@@ -1,0 +1,17 @@
+# Separate env for transfer_learning.ipynb (MoViNet-A0, Kinetics-600, TensorFlow + Apple Metal GPU).
+# Not .venv-tf: tf-models-official (the MoViNet code) pulls ~60 extra packages and a different
+# absl-py, and .venv-tf is pinned for the long model_training_tf.ipynb run. Same TensorFlow,
+# metal and numpy pins as requirements-tf.txt; Keras 2 (tf-keras) is what MoViNet is written in.
+#   uv venv .venv-tl --python 3.12
+#   uv pip install --python .venv-tl/bin/python -r requirements-tl.txt
+#   .venv-tl/bin/python -m ipykernel install --user --name action-recognition-tl --display-name "Python 3.12 (TF transfer learning)"
+tensorflow==2.18.1
+tensorflow-metal==1.2.0
+tf-keras==2.18.0
+tf-models-official==2.18.0
+tensorflow-metadata==1.16.1  # newer needs protobuf 6; TF 2.18 needs protobuf 5
+numpy==2.0.2
+opencv-python-headless==5.1.0.95
+pandas==3.1.2
+matplotlib==3.11.2
+ipykernel==7.4.0

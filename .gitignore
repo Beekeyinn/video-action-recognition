@@ -15,8 +15,6 @@ wheels/
 
 # Virtual environments
 .venv
-.venv-tf/
-.venv-tl/
 
 # Training artifacts and notebook scratch files
 runs/
@@ -24,6 +22,5 @@ models/
 .ipynb_checkpoints/
 .claude/
 
-
-
-
+# Local documents and slides
+.cache/
